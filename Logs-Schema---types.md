@@ -1,5 +1,5 @@
 # logs
-
+```javascript
 {
  "timestamp": <Time in Human Readable format,
  "thread_id": string,
@@ -12,3 +12,4 @@
  "raw_response: <standard_response> | null,
  "error_message": string | null,
 }
+```
